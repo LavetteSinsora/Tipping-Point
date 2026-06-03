@@ -24,7 +24,7 @@ Node.js is the free tool that runs the game on your machine.
 
 **Option A — you received a ZIP file or folder:** unzip it somewhere easy to find (e.g. your Desktop). You now have a folder containing this README. Skip to Step 3.
 
-**Option B — from a code link (GitHub):** if you were given a web link to the code, open it, click the green **“Code”** button, choose **“Download ZIP”**, and unzip it. (Advanced users can instead run `git clone <REPO_URL>`.)
+**Option B — from GitHub:** open **https://github.com/LavetteSinsora/Tipping-Point**, click the green **“Code”** button, choose **“Download ZIP”**, and unzip it. (Advanced users can instead run `git clone https://github.com/LavetteSinsora/Tipping-Point.git`.)
 
 ### Step 3 — Open a Terminal **inside** the project folder
 
